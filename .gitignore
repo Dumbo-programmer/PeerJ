@@ -1,0 +1,16 @@
+main.tex
+main.fls
+main.fdb_latexmk
+*.log
+*.aux
+*.toc
+*.out
+*.lof
+main.pdf
+*.synctex.gz
+results.pdf
+view.jpg
+.venv
+.vscode
+wlpeerj.cls
+sample.bib

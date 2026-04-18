@@ -1,0 +1,81 @@
+\begin{thebibliography}{}
+
+\bibitem[Bishop, 2006]{bishop2006prml}
+Bishop, C.~M. (2006).
+\newblock {\em Pattern Recognition and Machine Learning}.
+\newblock Springer.
+
+\bibitem[Breiman et~al., 1984]{breiman1984cart}
+Breiman, L., Friedman, J.~H., Olshen, R.~A., and Stone, C.~J. (1984).
+\newblock {\em Classification and Regression Trees}.
+\newblock Wadsworth International Group.
+
+\bibitem[Brodersen et~al., 2010]{brodersen2010balanced}
+Brodersen, K.~H., Ong, C.~S., Stephan, K.~E., and Buhmann, J.~M. (2010).
+\newblock The balanced accuracy and its posterior distribution.
+\newblock In {\em Proceedings of the 20th International Conference on Pattern
+  Recognition}, pages 3121--3124.
+
+\bibitem[Cortes and Vapnik, 1995]{cortes1995svm}
+Cortes, C. and Vapnik, V. (1995).
+\newblock Support-vector networks.
+\newblock {\em Machine Learning}, 20(3):273--297.
+
+\bibitem[Demsar, 2006]{demsar2006stat}
+Demsar, J. (2006).
+\newblock Statistical comparisons of classifiers over multiple data sets.
+\newblock {\em Journal of Machine Learning Research}, 7:1--30.
+
+\bibitem[Dua and Graff, 2019]{dua2019uci}
+Dua, D. and Graff, C. (2019).
+\newblock Uci machine learning repository.
+\newblock https://archive.ics.uci.edu.
+
+\bibitem[Fisher, 1936]{fisher1936iris}
+Fisher, R.~A. (1936).
+\newblock The use of multiple measurements in taxonomic problems.
+\newblock {\em Annals of Eugenics}, 7(2):179--188.
+
+\bibitem[Friedman, 1940]{friedman1940rank}
+Friedman, M. (1940).
+\newblock A comparison of alternative tests of significance for the problem of
+  $m$ rankings.
+\newblock {\em The Annals of Mathematical Statistics}, 11(1):86--92.
+
+\bibitem[Holm, 1979]{holm1979sequential}
+Holm, S. (1979).
+\newblock A simple sequentially rejective multiple test procedure.
+\newblock {\em Scandinavian Journal of Statistics}, 6(2):65--70.
+
+\bibitem[Kohavi, 1995]{kohavi1995cross}
+Kohavi, R. (1995).
+\newblock A study of cross-validation and bootstrap for accuracy estimation and
+  model selection.
+\newblock In {\em Proceedings of the Fourteenth International Joint Conference
+  on Artificial Intelligence}, pages 1137--1143.
+
+\bibitem[Pedregosa et~al., 2011]{pedregosa2011scikit}
+Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel,
+  O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., Vanderplas, J.,
+  Passos, A., Cournapeau, D., Brucher, M., Perrot, M., and Duchesnay, E.
+  (2011).
+\newblock Scikit-learn: Machine learning in python.
+\newblock {\em Journal of Machine Learning Research}, 12:2825--2830.
+
+\bibitem[Powers, 2011]{powers2011evaluation}
+Powers, D. M.~W. (2011).
+\newblock Evaluation: From precision, recall and f-measure to roc,
+  informedness, markedness and correlation.
+\newblock {\em Journal of Machine Learning Technologies}, 2(1):37--63.
+
+\bibitem[Rumelhart et~al., 1986]{rumelhart1986backprop}
+Rumelhart, D.~E., Hinton, G.~E., and Williams, R.~J. (1986).
+\newblock Learning representations by back-propagating errors.
+\newblock {\em Nature}, 323(6088):533--536.
+
+\bibitem[Wilcoxon, 1945]{wilcoxon1945}
+Wilcoxon, F. (1945).
+\newblock Individual comparisons by ranking methods.
+\newblock {\em Biometrics Bulletin}, 1(6):80--83.
+
+\end{thebibliography}

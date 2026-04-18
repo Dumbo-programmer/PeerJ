@@ -1,0 +1,7 @@
+dataset,Decision Tree,Neural Network,SVM (RBF)
+Iris,2.0,3.0,1.0
+Wine,3.0,2.0,1.0
+Breast Cancer,3.0,2.0,1.0
+Digits,3.0,2.0,1.0
+Digits (3 vs 8),2.0,3.0,1.0
+Average Rank,2.6,2.4,1.0
